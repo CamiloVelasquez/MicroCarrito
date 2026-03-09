@@ -1,7 +1,8 @@
 {
   "name": "carrito",
   "scripts": {
-    "start": "webpack serve --mode development"
+    "start": "webpack serve --mode development",
+    "build": "webpack --mode production"
   },
   "dependencies": {
     "react": "^18.2.0",
